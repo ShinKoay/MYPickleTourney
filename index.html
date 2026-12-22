@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYTourney Hub</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 1rem; margin-bottom: .75rem; }
+    .meta { color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>MYTourney Hub (Malaysia)</h1>
+  <p id="sync-status" class="meta">Loading tournaments.json…</p>
+
+  <div class="controls">
+    <select id="year-filter"><option value="">All Years</option></select>
+    <select id="platform-filter"><option value="">All Platforms</option></select>
+    <input id="search" type="search" placeholder="Search name, venue, category..." />
+  </div>
+
+  <div id="list"></div>
+
+  <script>
+    const FALLBACK = [
+      { id: "sample-1", platform: "SportsSync", sport: "Pickleball", name: "Sample Open (waiting for scraper run)", year: 2027, venue: "Petaling Jaya", state: "Selangor", categories: [{ name: "Mixed Doubles", price_myr: 180 }], url: "#" }
+    ];
+
+    let tournaments = [];
+
+    async function loadData() {
+      const statusEl = document.getElementById("sync-status");
+      try {
+        const res = await fetch("./tournaments.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        tournaments = Array.isArray(data.tournaments) ? data.tournaments : [];
+        statusEl.textContent = `Source: tournaments.json · Last synced: ${data.updated_at || "unknown"} · ${tournaments.length} items`;
+      } catch (err) {
+        tournaments = FALLBACK;
+        statusEl.textContent = `Showing fallback sample (${err.message}). Run the GitHub Action to generate tournaments.json.`;
+      }
+      populateFilters();
+      render();
+    }
+
+    function populateFilters() {
+      const years = [...new Set(tournaments.map(t => t.year).filter(Boolean))].sort();
+      const platforms = [...new Set(tournaments.map(t => t.platform).filter(Boolean))].sort();
+      const ySel = document.getElementById("year-filter");
+      const pSel = document.getElementById("platform-filter");
+      ySel.innerHTML = '<option value="">All Years</option>' + years.map(y => `<option value="${y}">${y}</option>`).join("");
+      pSel.innerHTML = '<option value="">All Platforms</option>' + platforms.map(p => `<option value="${p}">${p}</option>`).join("");
+    }
+
+    function render() {
+      const y = document.getElementById("year-filter").value;
+      const p = document.getElementById("platform-filter").value;
+      const q = document.getElementById("search").value.trim().toLowerCase();
+
+      const filtered = tournaments.filter(t => {
+        if (y && String(t.year) !== y) return false;
+        if (p && t.platform !== p) return false;
+        if (q) {
+          const blob = JSON.stringify(t).toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const list = document.getElementById("list");
+      if (!filtered.length) {
+        list.innerHTML = "<p>No matching tournaments.</p>";
+        return;
+      }
+
+      list.innerHTML = filtered.map(t => {
+        const cats = (t.categories || []).map(c => `${c.name || "Category"} (RM ${c.price_myr ?? "?"})`).join(", ");
+        return `
+          <div class="card">
+            <strong>${t.name || "Untitled"}</strong>
+            <div class="meta">${t.platform || ""} · ${t.year || ""} · ${t.venue || "TBA"}${t.state ? ", " + t.state : ""}</div>
+            <div>Categories: ${cats || "Check listing for pricing"}</div>
+            ${t.url ? `<a href="${t.url}" target="_blank" rel="noopener">Open listing</a>` : ""}
+          </div>
+        `;
+      }).join("");
+    }
+
+    ["year-filter", "platform-filter", "search"].forEach(id => {
+      document.getElementById(id).addEventListener("input", render);
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
