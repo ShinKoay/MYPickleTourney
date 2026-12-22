@@ -56,7 +56,6 @@ def is_junk_title(title: str) -> bool:
 
 
 def fetch_sports_we_play():
-    print("[SWP] status:", resp.status_code, "keys:", list(payload.keys()) if isinstance(payload, dict) else type(payload))
     headers = {
         **HEADERS,
         "Accept": "*/*",
@@ -96,7 +95,14 @@ def fetch_sports_we_play():
             or payload.get("list")
             or []
         )
+        print(
+            "[SWP] offset:", offset,
+            "status:", resp.status_code,
+            "keys:", list(payload.keys()) if isinstance(payload, dict) else type(payload),
+            "rows:", len(rows),
+        )
         if not rows:
+            print("[SWP] empty payload sample:", str(payload)[:400])
             break
 
         new_in_page = 0
