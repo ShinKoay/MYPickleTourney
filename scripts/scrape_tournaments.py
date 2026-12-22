@@ -38,7 +38,16 @@ SWP_PARAMS = {
     "lang": "en",
 }
 # Paste the exact JSON payload from DevTools -> Payload if {} returns empty
-SWP_BODY = {}
+SWP_BODY = {
+    "filter": {"date": "2026-12-22"},
+    "selectedTab": "all_tournament",
+    "sportType": "all",
+    "offSet": 0,
+    "nearbyFilter": {},
+    "queryText": None,
+    "userCoordinate": {"la": 0, "lo": 0},
+    "user-id": "",
+}
 
 
 def is_junk_title(title: str) -> bool:
@@ -56,45 +65,74 @@ def fetch_sports_we_play():
         "X-Timezone": "Asia/Singapore",
         "device-id": uuid.uuid4().hex,
     }
-    resp = requests.post(
-        SWP_URL, params=SWP_PARAMS, headers=headers, json=SWP_BODY, timeout=25
-    )
-    resp.raise_for_status()
-    payload = resp.json()
-
-    rows = (
-        payload.get("data")
-        if isinstance(payload.get("data"), list)
-        else payload.get("data", {}).get("list")
-        or payload.get("data", {}).get("records")
-        or payload.get("list")
-        or []
-    )
 
     items = []
-    for row in rows:
-        name = (
-            row.get("tournamentName") or row.get("name") or row.get("title") or ""
-        ).strip()
-        if is_junk_title(name):
-            continue
-        start = str(row.get("startDate") or row.get("start_date") or "")
-        end = str(row.get("endDate") or row.get("end_date") or "")
-        year = int(start[:4]) if len(start) >= 4 and start[:4].isdigit() else 2026
-        items.append({
-            "id": f"swp-{row.get('id') or row.get('tournamentId') or abs(hash(name + start))}",
-            "platform": "Sports We Play",
-            "sport": row.get("sportName") or row.get("sport") or "Pickleball",
-            "name": name,
-            "year": year,
-            "dates": f"{start} - {end}".strip(" -") if (start or end) else None,
-            "venue": row.get("venueName") or row.get("venue") or row.get("location"),
-            "state": row.get("stateName") or row.get("state") or "Malaysia",
-            "categories": [],
-            "url": row.get("shareUrl") or row.get("url") or "https://www.swp.solemas.com/tournament",
-        })
-    return items
+    seen_ids = set()
+    offset = 0
 
+    for _ in range(25):  # safety cap: up to 500 tournaments
+        body = {
+            "filter": {"date": "2026-12-22"},
+            "selectedTab": "all_tournament",
+            "sportType": "all",
+            "offSet": offset,
+            "nearbyFilter": {},
+            "queryText": None,
+            "userCoordinate": {"la": 0, "lo": 0},
+            "user-id": "",
+        }
+        resp = requests.post(
+            SWP_URL, params=SWP_PARAMS, headers=headers, json=body, timeout=25
+        )
+        resp.raise_for_status()
+        payload = resp.json()
+
+        rows = (
+            payload.get("data")
+            if isinstance(payload.get("data"), list)
+            else payload.get("data", {}).get("list")
+            or payload.get("data", {}).get("records")
+            or payload.get("list")
+            or []
+        )
+        if not rows:
+            break
+
+        new_in_page = 0
+        for row in rows:
+            name = (
+                row.get("tournamentName") or row.get("name") or row.get("title") or ""
+            ).strip()
+            if is_junk_title(name):
+                continue
+            raw_id = str(row.get("id") or row.get("tournamentId") or f"{name}-{row.get('startDate', '')}")
+            if raw_id in seen_ids:
+                continue
+            seen_ids.add(raw_id)
+            new_in_page += 1
+
+            start = str(row.get("startDate") or row.get("start_date") or "")
+            end = str(row.get("endDate") or row.get("end_date") or "")
+            year = int(start[:4]) if len(start) >= 4 and start[:4].isdigit() else 2026
+
+            items.append({
+                "id": f"swp-{raw_id}",
+                "platform": "Sports We Play",
+                "sport": row.get("sportName") or row.get("sport") or "Pickleball",
+                "name": name,
+                "year": year,
+                "dates": f"{start} - {end}".strip(" -") if (start or end) else None,
+                "venue": row.get("venueName") or row.get("venue") or row.get("location"),
+                "state": row.get("stateName") or row.get("state") or "Malaysia",
+                "categories": [],
+                "url": row.get("shareUrl") or row.get("url") or "https://www.swp.solemas.com/tournament",
+            })
+
+        if new_in_page == 0 or len(rows) < 20:
+            break
+        offset += len(rows)
+
+    return items
 
 def fetch_sportssync():
     url = "https://www.sportssync.asia/tournament/index"
