@@ -1,1245 +1,9 @@
 {
-  "updated_at": "2026-12-31T05:36:37.858679+00:00",
-  "count": 258,
+  "updated_at": "2027-01-01T05:56:14.532747+00:00",
+  "count": 155,
   "tournaments": [
     {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Fila Pickleball Championship Series 2026 - League III Finished , 31 Oct – 1 Nov, THE HOOD @ KL Prize RM75,200 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4083475280504105184",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Fila Pickleball Championship Series 2026 - League III Finished , 31 Oct – 1 Nov, THE HOOD @ KL Prize RM75,200 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/420"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "AGE IS JUST A NUMBER PICKLEBALL CHAMPIONSHIP 2026 Finished , 31 Oct – 1 Nov, X Park PJ South (Taman Medan), Petaling Jaya Prize RM26,400",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4082957279247683371",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "AGE IS JUST A NUMBER PICKLEBALL CHAMPIONSHIP 2026 Finished , 31 Oct – 1 Nov, X Park PJ South (Taman Medan), Petaling Jaya Prize RM26,400",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/407"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SKPT SHOWDOWN 2026 SINGLE OPEN & MIXED DOUBLES Finished , 1 Nov, THE PICKLE VIBE SERI KEMBANGAN Prize RM4,150",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2334541361184593051",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SKPT SHOWDOWN 2026 SINGLE OPEN & MIXED DOUBLES Finished , 1 Nov, THE PICKLE VIBE SERI KEMBANGAN Prize RM4,150",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/486"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SnackRight Women's Pickleball Tournament 2026 Finished , 7 Nov, PLAYA Racquet Club @ PARC Subang Prize RM31,400 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-48630145190546203",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SnackRight Women's Pickleball Tournament 2026 Finished , 7 Nov, PLAYA Racquet Club @ PARC Subang Prize RM31,400 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/414"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "THE NEW DOUBLE BOUNCE CHAMPIONSHIP 2026 Finished , 7–9 Nov, Double Bounce Balakong, Selangor Prize RM39,000",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2159301814996598192",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "THE NEW DOUBLE BOUNCE CHAMPIONSHIP 2026 Finished , 7–9 Nov, Double Bounce Balakong, Selangor Prize RM39,000",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/422"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "ADENLAND GAMEPOINT PICKLEBALL CUP Finished , 7–8 Nov, GamePoint Avia Plus, Rawang Prize RM34,650 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-5697993732732526233",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "ADENLAND GAMEPOINT PICKLEBALL CUP Finished , 7–8 Nov, GamePoint Avia Plus, Rawang Prize RM34,650 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/441"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickleblast Immunomax Family Fun Day Tournament Finished , 7 Nov, Tela Park Pickleball Center Prize ₱44,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6854534917180285788",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickleblast Immunomax Family Fun Day Tournament Finished , 7 Nov, Tela Park Pickleball Center Prize ₱44,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/453"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "BOLA PIKEL HOT Finished , 7 Nov, Tomaz Pickleball Club Prize RM6,600",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-1303683457428610662",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "BOLA PIKEL HOT Finished , 7 Nov, Tomaz Pickleball Club Prize RM6,600",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/514"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Penang's Game ON! Women's Team Challenge Finished , 7 Nov, Game On Pickle, GOP (Burma Road) Penang Prize RM7,076 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-459030309906267021",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Penang's Game ON! Women's Team Challenge Finished , 7 Nov, Game On Pickle, GOP (Burma Road) Penang Prize RM7,076 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/490"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Haier x WBC Pickleball Tournament Finished , 7 Nov, Ipoh Pickleball Fun Club Prize RM20,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4265951546191438259",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Haier x WBC Pickleball Tournament Finished , 7 Nov, Ipoh Pickleball Fun Club Prize RM20,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/474"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Somersby 0.0 KICKS Royal Rumble 2.0 (The Clash Of Titans) Finished , 26 Apr – 11 Nov, KICKS The Pickle Exchange, Johor Bahru Prize RM17,460 ",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4443809015115379616",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Somersby 0.0 KICKS Royal Rumble 2.0 (The Clash Of Titans) Finished , 26 Apr – 11 Nov, KICKS The Pickle Exchange, Johor Bahru Prize RM17,460 ",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/207"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Atomic Cup - Women’s Double Combine Below 5.099 Finished , 11 Nov, Picklestop, Balakong Prize RM1,664",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2185806366694759824",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Atomic Cup - Women’s Double Combine Below 5.099 Finished , 11 Nov, Picklestop, Balakong Prize RM1,664",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/468"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1111) Finished , 11 Nov, 91 Pickleball Arena, 91 Pickleball Clubho",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2350929920352571774",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1111) Finished , 11 Nov, 91 Pickleball Arena, 91 Pickleball Clubho",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/432"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "WPC Skudai Finished , 12–15 Nov, Skudai Johor Bahru Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-8652350724252469906",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "WPC Skudai Finished , 12–15 Nov, Skudai Johor Bahru Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/543"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MSA: The Big Dink Pickleball Tournament Finished , 13 Nov, PicklePark @ Flour, Fire & Stones Prize RM3,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-254852567453654596",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MSA: The Big Dink Pickleball Tournament Finished , 13 Nov, PicklePark @ Flour, Fire & Stones Prize RM3,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/527"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "KEJOHANAN SUKAN BAHARU KBS 2026 (HSN 2026) Finished , 14–15 Nov, P4 Pickleball Sports (Bukit Jalil), Kuala Lumpur Prize RM16,800 DUPR rated ",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4864111539418444890",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "KEJOHANAN SUKAN BAHARU KBS 2026 (HSN 2026) Finished , 14–15 Nov, P4 Pickleball Sports (Bukit Jalil), Kuala Lumpur Prize RM16,800 DUPR rated ",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/379"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PickleSmash Team Event 30+ Edition *Postpone* Finished , 14–15 Nov, Play@Bkgcr Prize RM14,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-3850495401013257519",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PickleSmash Team Event 30+ Edition *Postpone* Finished , 14–15 Nov, Play@Bkgcr Prize RM14,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/278"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Interstate Charity Master Cup 2026 (Penang) Finished , 14 Nov, Pickle By The Sea, Gurney Drive, Penang Prize RM30,000 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-804356902667199971",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Interstate Charity Master Cup 2026 (Penang) Finished , 14 Nov, Pickle By The Sea, Gurney Drive, Penang Prize RM30,000 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/386"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Beyond The Pickle Court: Breaking The Ice On Men’s Urological Health. Finished , 14 Nov, Starling Pickl3 Town",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-938711486625150335",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Beyond The Pickle Court: Breaking The Ice On Men’s Urological Health. Finished , 14 Nov, Starling Pickl3 Town",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/463"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "2026 年槟州华文独中第二届匹克球锦标赛 Finished , 14 Nov, Game On Pickle, Penang",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2873513242188303616",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "2026 年槟州华文独中第二届匹克球锦标赛 Finished , 14 Nov, Game On Pickle, Penang",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/482"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PICKLE FOR PAGES | A Birthday Charity Pickleball Tournament Finished , 14 Nov, Tela Park Pickleball Center",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-7261365742501357492",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PICKLE FOR PAGES | A Birthday Charity Pickleball Tournament Finished , 14 Nov, Tela Park Pickleball Center",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/472"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PREMIUMLOGY GROUP PICKLEBALL TOURNAMENT Finished , 14 Nov, THE PICKLE VIBE SERI KEMBANGAN Prize RM20,400",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-573136732542124600",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PREMIUMLOGY GROUP PICKLEBALL TOURNAMENT Finished , 14 Nov, THE PICKLE VIBE SERI KEMBANGAN Prize RM20,400",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/416"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "CPC x ZURA Presents - [EMPIRE CUP - A NEW DYNASTY RISES] Mixed Doubles Combine <5.5 Finished , 14 Nov, 91 Hextar World @ Empire City Damansa",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4233211368245487498",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "CPC x ZURA Presents - [EMPIRE CUP - A NEW DYNASTY RISES] Mixed Doubles Combine <5.5 Finished , 14 Nov, 91 Hextar World @ Empire City Damansa",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/449"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES ≤2.8 | MEN'S DOUBLES ≤3.3 (Open Age)(1114) Finished , 14 Nov, The Pickle Hub, Kuala lumpur Prize RM5,949 DUPR",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-918994327968530268",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES ≤2.8 | MEN'S DOUBLES ≤3.3 (Open Age)(1114) Finished , 14 Nov, The Pickle Hub, Kuala lumpur Prize RM5,949 DUPR",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/428"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickleball Playground @ Publika Finished , 14–21 Nov, Publika, Mont Kiara Prize RM20,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-8300078080642439495",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickleball Playground @ Publika Finished , 14–21 Nov, Publika, Mont Kiara Prize RM20,000 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/504"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "NVTH OPEN 2026 Finished , 15 Nov, ATP Club - Pickleball Johor Bahru, ATP CLUB, JOHOR BAHRU Prize RM19,319 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-1842336097052460824",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "NVTH OPEN 2026 Finished , 15 Nov, ATP Club - Pickleball Johor Bahru, ATP CLUB, JOHOR BAHRU Prize RM19,319 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/333"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "P3 50s Women Doubles <3.5 Finished , 15 Nov, P3 Kuchai Lama, Kuala Lumpur Prize RM1,400",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2657782806693570475",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "P3 50s Women Doubles <3.5 Finished , 15 Nov, P3 Kuchai Lama, Kuala Lumpur Prize RM1,400",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/446"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Glocomp Pickleball Invitational 2026 Finished , 19 Nov, Tomaz Pickleball Club",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-8909254377299886668",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Glocomp Pickleball Invitational 2026 Finished , 19 Nov, Tomaz Pickleball Club",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/554"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "LEAN HUAT MOTOR SABAH OPEN PICKLEBALL TOURNAMENT Finished , 19–22 Nov, Picklelab Tawau, SABAH Prize RM50,600 DUPR rated event Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6738516141895329952",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "LEAN HUAT MOTOR SABAH OPEN PICKLEBALL TOURNAMENT Finished , 19–22 Nov, Picklelab Tawau, SABAH Prize RM50,600 DUPR rated event Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/455"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "KEJOHANAN PICKLEBALL PBBM 2026 (SUKANUN) Finished , 20–22 Nov, Ultra Sports Center, 168 Park Mall Selayang",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-957585087718123808",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "KEJOHANAN PICKLEBALL PBBM 2026 (SUKANUN) Finished , 20–22 Nov, Ultra Sports Center, 168 Park Mall Selayang",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/556"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Kejohanan Pickleball Media 2026 Finished , 21 Nov, Pickleball Playground",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-8399634301866049632",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Kejohanan Pickleball Media 2026 Finished , 21 Nov, Pickleball Playground",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/518"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "BOOM+ Pickleball Championship 2026 Powered by PruBSN Finished , 21 Nov, The Hood, Kuala Lumpur Prize RM6,600 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6852202756676404832",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "BOOM+ Pickleball Championship 2026 Powered by PruBSN Finished , 21 Nov, The Hood, Kuala Lumpur Prize RM6,600 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/500"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MAKSAK Games 2026 - Pickleball Finished , 21 Nov, Grand Rally Pickleball, Shah Alam",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-188684459130036169",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MAKSAK Games 2026 - Pickleball Finished , 21 Nov, Grand Rally Pickleball, Shah Alam",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/511"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SKPT NOV PICKLEBALL TOURNAMENT Finished , 21 Nov, The Pickle Vibe @ Kinrara, Puchong Prize RM5,200 DUPR rated event Details coming soon",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Bika Cup X Elite Finished , 21 Nov, Play! at Dewani, Johor (Play!Dewani) Prize RM14,000 DUPR rated event Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-3318970788253724197",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Bika Cup X Elite Finished , 21 Nov, Play! at Dewani, Johor (Play!Dewani) Prize RM14,000 DUPR rated event Livestreamed",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/498"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Fila Pickleball Championship Series 2026 - Grand Finale Finished , 21–22 Nov, PLAYA Racquet Club @ PARC Subang Prize RM81,600 DUPR rated eve",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-9032478477378586539",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Fila Pickleball Championship Series 2026 - Grand Finale Finished , 21–22 Nov, PLAYA Racquet Club @ PARC Subang Prize RM81,600 DUPR rated eve",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/516"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1121) Finished , 21 Nov, The Pickle Hub Cheras Prize RM5,949 DUPR ",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4185315973071433598",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1121) Finished , 21 Nov, The Pickle Hub Cheras Prize RM5,949 DUPR ",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/436"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickle Circus Men’s Doubles Face-Off (Combined DUPR <5.8) Finished , 21 Nov, Double Bounce Balakong Prize RM1,464",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-3787304482679106356",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Pickle Circus Men’s Doubles Face-Off (Combined DUPR <5.8) Finished , 21 Nov, Double Bounce Balakong Prize RM1,464",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/487"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MELILEA Pickleball Tournament 2026 Finished , 22 Nov, 91 Pickleball Clubhouse (Melaka), 75350 Malacca Prize RM14,400 DUPR rated event Livest",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6322239469391205318",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "MELILEA Pickleball Tournament 2026 Finished , 22 Nov, 91 Pickleball Clubhouse (Melaka), 75350 Malacca Prize RM14,400 DUPR rated event Livest",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/421"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "ThemeGood Pickleball Championship 2026 Finished , 22 Nov, 91 Pickleball Clubhouse (Aeon Station 18), Ipoh Prize RM12,888 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-5515174807865954610",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "ThemeGood Pickleball Championship 2026 Finished , 22 Nov, 91 Pickleball Clubhouse (Aeon Station 18), Ipoh Prize RM12,888 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/476"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SEPA PICKLEBALL CUP 2026 Finished , 22 Nov, Tomaz Pickleball Club, Subang Prize RM27,664 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-4249994873544697261",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "SEPA PICKLEBALL CUP 2026 Finished , 22 Nov, Tomaz Pickleball Club, Subang Prize RM27,664 DUPR rated event",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/450"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PLAYSTATE OPEN Pickleball Tournament Finished , 22 Nov, ATP Club - Pickleball Johor Bahru Prize RM5,670",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-5137691226931245361",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "PLAYSTATE OPEN Pickleball Tournament Finished , 22 Nov, ATP Club - Pickleball Johor Bahru Prize RM5,670",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/488"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Karnival SUGAR (Pickleball) Peringkat Kebangsaan 2026 Finished , 25–26 Nov, Pickledoh @ Uniten",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-3426151253182107204",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Karnival SUGAR (Pickleball) Peringkat Kebangsaan 2026 Finished , 25–26 Nov, Pickledoh @ Uniten",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/553"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES ≤2.8 | MEN'S DOUBLES ≤3.3 (Open Age)(1125) Finished , 25 Nov, 91 Pickleball Arena, 91 Pickleball Clubhouse US",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-7588778041940991916",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES ≤2.8 | MEN'S DOUBLES ≤3.3 (Open Age)(1125) Finished , 25 Nov, 91 Pickleball Arena, 91 Pickleball Clubhouse US",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/434"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Regal Rally @ Battle of the Year 2026 Finished , 27–29 Nov, PLAYA Racquet Club @ PARC Subang Prize RM112,400 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2659176174168770912",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Regal Rally @ Battle of the Year 2026 Finished , 27–29 Nov, PLAYA Racquet Club @ PARC Subang Prize RM112,400 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/357"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Empire Sport Day - Combine 5.8 & 7.0 Finished , 27–29 Nov, Empire Pickle Club Prize RM16,300 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6119416605020287989",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Empire Sport Day - Combine 5.8 & 7.0 Finished , 27–29 Nov, Empire Pickle Club Prize RM16,300 DUPR rated event",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/515"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Karnival Sukan Alumni SBP 2026 - Pickleball Finished , 28 Nov, Sejiwa Social Club, Cyberjaya",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-72482414473487919",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Karnival Sukan Alumni SBP 2026 - Pickleball Finished , 28 Nov, Sejiwa Social Club, Cyberjaya",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/499"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Lake View Inter-Community Pickleball Tournament 2.0 Finished , 28 Nov, The Lake View Club, Subang Prize RM12,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-2555633659319612420",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Lake View Inter-Community Pickleball Tournament 2.0 Finished , 28 Nov, The Lake View Club, Subang Prize RM12,000",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/362"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Four Points by Sheraton Desaru Pickleball Tournament Series 2026 Finished , 28 Nov, Pickle Friends, Kota Tinggi Prize RM8,076 DUPR rated eve",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-5764329987806439554",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Four Points by Sheraton Desaru Pickleball Tournament Series 2026 Finished , 28 Nov, Pickle Friends, Kota Tinggi Prize RM8,076 DUPR rated eve",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/451"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "3 Damansara Social Fun Pickleball Tournament Finished , 28–29 Nov, 3 Damansara Mall Prize RM24,200",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-6541399757300658743",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "3 Damansara Social Fun Pickleball Tournament Finished , 28–29 Nov, 3 Damansara Mall Prize RM24,200",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/525"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Paleta Sakka Pickleball Championship 2026 Finished , 28 Nov, Star Pickleball, Kuching Prize RM30,000 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-1328479917216011744",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "Paleta Sakka Pickleball Championship 2026 Finished , 28 Nov, Star Pickleball, Kuching Prize RM30,000 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/375"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "WORLD HEART DAY HEALTH FEST 2026 Finished , 29 Nov, Peak Sports Hub - Jaya Setia, Brunei Prize B$2,100 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-7039349396688925714",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "WORLD HEART DAY HEALTH FEST 2026 Finished , 29 Nov, Peak Sports Hub - Jaya Setia, Brunei Prize B$2,100 DUPR rated event Livestreamed",
-      "year": 2026,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/378"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1202) Finished , 2 Dec, 91 Pickleball Arena, 91 Pickleball Clubhou",
@@ -1251,7 +15,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-275890327928455153",
+      "id": "sportssync-7335192224565982307",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "🏆 BLISS LEAGUE 🏆 MEN'S DOUBLES AGE 40+ ≤2.8 | MEN'S DOUBLES AGE 40+ ≤3.3 (1202) Finished , 2 Dec, 91 Pickleball Arena, 91 Pickleball Clubhou",
@@ -1263,7 +27,7 @@
       "url": "https://www.sportssync.asia/tournament/437"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "KEJOHANAN TERBUKA PICKLEBALL JUNIOR PUTRAJAYA SIRI KE-3 - TAHUN 2026 Finished , 5 Dec, 11PIKELBOLA, DANAU GOLF UKM, Putrajaya",
@@ -1275,7 +39,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2117314336393394480",
+      "id": "sportssync-2207361958209460248",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "KEJOHANAN TERBUKA PICKLEBALL JUNIOR PUTRAJAYA SIRI KE-3 - TAHUN 2026 Finished , 5 Dec, 11PIKELBOLA, DANAU GOLF UKM, Putrajaya",
@@ -1287,7 +51,7 @@
       "url": "https://www.sportssync.asia/tournament/526"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle4Purpose Season 2 Finished , 5–6 Dec, Playa Racquet Club @Subang Prize RM104,538 DUPR rated event Livestreamed",
@@ -1299,7 +63,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1350643418216938032",
+      "id": "sportssync-498470045991539074",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle4Purpose Season 2 Finished , 5–6 Dec, Playa Racquet Club @Subang Prize RM104,538 DUPR rated event Livestreamed",
@@ -1311,7 +75,7 @@
       "url": "https://www.sportssync.asia/tournament/480"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE SNOWMAN CUP 2026 Finished , 5 Dec, Picklestop Balakong Prize RM13,500",
@@ -1323,7 +87,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-356332139806711418",
+      "id": "sportssync-7979916980161870712",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE SNOWMAN CUP 2026 Finished , 5 Dec, Picklestop Balakong Prize RM13,500",
@@ -1335,7 +99,7 @@
       "url": "https://www.sportssync.asia/tournament/529"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "[FULL] BJAK tournament Finished , 5 Dec, The Hood @ KL Prize RM54,400 DUPR rated event Livestreamed",
@@ -1347,7 +111,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7467617677168107553",
+      "id": "sportssync-7153545620030645888",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "[FULL] BJAK tournament Finished , 5 Dec, The Hood @ KL Prize RM54,400 DUPR rated event Livestreamed",
@@ -1359,7 +123,7 @@
       "url": "https://www.sportssync.asia/tournament/523"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "ACE Pickleball 2026 Grand Finale Finished , 5–6 Dec, Playpoint Sport Centre, Cheras Prize RM14,800 DUPR rated event",
@@ -1371,7 +135,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-377521628838759256",
+      "id": "sportssync-1541964292108181070",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "ACE Pickleball 2026 Grand Finale Finished , 5–6 Dec, Playpoint Sport Centre, Cheras Prize RM14,800 DUPR rated event",
@@ -1383,7 +147,7 @@
       "url": "https://www.sportssync.asia/tournament/505"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "P3 35+ Mix Doubles Tournament Combined 6.599 Finished , 5 Dec, P3 Kuchai Lama, Kuala Lumpur Prize RM1,950 DUPR rated event",
@@ -1395,7 +159,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2484147886809290853",
+      "id": "sportssync-8486873964236573917",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "P3 35+ Mix Doubles Tournament Combined 6.599 Finished , 5 Dec, P3 Kuchai Lama, Kuala Lumpur Prize RM1,950 DUPR rated event",
@@ -1407,7 +171,7 @@
       "url": "https://www.sportssync.asia/tournament/509"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Sama-Sama Pickleball Cup 2026 Finished , 6 Dec, Singapore Prize S$24,353 DUPR rated event",
@@ -1419,7 +183,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3378452352534192147",
+      "id": "sportssync-5902717681003729420",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Sama-Sama Pickleball Cup 2026 Finished , 6 Dec, Singapore Prize S$24,353 DUPR rated event",
@@ -1431,7 +195,7 @@
       "url": "https://www.sportssync.asia/tournament/470"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE SCHOOL OF PICKLEBALL CHAMPIONSHIP 2026 Finished , 6 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM16,100",
@@ -1443,7 +207,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8005003382739357577",
+      "id": "sportssync-108647116088912391",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE SCHOOL OF PICKLEBALL CHAMPIONSHIP 2026 Finished , 6 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM16,100",
@@ -1455,7 +219,7 @@
       "url": "https://www.sportssync.asia/tournament/489"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Novaland APP Asia Ho Chi Minh City Open 2026 Finished , 10–13 Dec, VIAS Pickleball Academy, Vietnam Prize US$50,000 DUPR rated event APP Asi",
@@ -1467,7 +231,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4636664373133346154",
+      "id": "sportssync-1032723797185317020",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Novaland APP Asia Ho Chi Minh City Open 2026 Finished , 10–13 Dec, VIAS Pickleball Academy, Vietnam Prize US$50,000 DUPR rated event APP Asi",
@@ -1479,7 +243,7 @@
       "url": "https://www.sportssync.asia/tournament/390"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Great Eastern Mall Picklefest 3.0 Social Pickleball Tournament Finished , 4 Jul – 12 Dec, Great Eastern Mall Prize RM12,667",
@@ -1491,7 +255,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6699861660473648943",
+      "id": "sportssync-4409295778434075648",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Great Eastern Mall Picklefest 3.0 Social Pickleball Tournament Finished , 4 Jul – 12 Dec, Great Eastern Mall Prize RM12,667",
@@ -1503,7 +267,7 @@
       "url": "https://www.sportssync.asia/tournament/236"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Interstate Charity Master Cup 2026 (Perak, Ipoh) Finished , 12 Dec, Ipoh Pickle Fun Club Prize RM30,000 DUPR rated event",
@@ -1515,7 +279,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8636318248266600742",
+      "id": "sportssync-6968036402496255628",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Interstate Charity Master Cup 2026 (Perak, Ipoh) Finished , 12 Dec, Ipoh Pickle Fun Club Prize RM30,000 DUPR rated event",
@@ -1527,7 +291,7 @@
       "url": "https://www.sportssync.asia/tournament/385"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "MTA Peakles Cup Pickleball Tournament 2026 Finished , 12 Dec, 91 Pickleball Clubhouse Melaka Prize RM30,292 DUPR rated event",
@@ -1539,7 +303,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7704502022160078565",
+      "id": "sportssync-5247905551921155180",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "MTA Peakles Cup Pickleball Tournament 2026 Finished , 12 Dec, 91 Pickleball Clubhouse Melaka Prize RM30,292 DUPR rated event",
@@ -1551,7 +315,7 @@
       "url": "https://www.sportssync.asia/tournament/419"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Loft Championship 2026 Finished , 12–13 Dec, Pickle Loft, Kuala Lumpur Prize RM55,740 DUPR rated event Livestreamed",
@@ -1563,7 +327,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1311286529170124737",
+      "id": "sportssync-28895717986940699",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Loft Championship 2026 Finished , 12–13 Dec, Pickle Loft, Kuala Lumpur Prize RM55,740 DUPR rated event Livestreamed",
@@ -1575,7 +339,7 @@
       "url": "https://www.sportssync.asia/tournament/469"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "A'rest x PickleFun Batu Pahat Tournament Finished , 12–13 Dec, PickleFun, Batu Pahat Prize RM31,800 DUPR rated event",
@@ -1587,7 +351,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8049480253520295858",
+      "id": "sportssync-519745734291172573",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "A'rest x PickleFun Batu Pahat Tournament Finished , 12–13 Dec, PickleFun, Batu Pahat Prize RM31,800 DUPR rated event",
@@ -1599,7 +363,7 @@
       "url": "https://www.sportssync.asia/tournament/473"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Christmas Team Cup Finished , 12–13 Dec, Warren Golf & Country Club, Singapore Prize S$6,680",
@@ -1611,7 +375,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7927612872811549388",
+      "id": "sportssync-764797140787259173",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Christmas Team Cup Finished , 12–13 Dec, Warren Golf & Country Club, Singapore Prize S$6,680",
@@ -1623,7 +387,7 @@
       "url": "https://www.sportssync.asia/tournament/506"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CPC x ZURA Presents - [EMPIRE CUP 2.0] Mixed Doubles Combine <5.5 Finished , 12 Dec, 91 Hextar World @ Empire City Damansara, 91 Pickleball ",
@@ -1635,7 +399,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-9017923103901632372",
+      "id": "sportssync-7436071230144073025",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CPC x ZURA Presents - [EMPIRE CUP 2.0] Mixed Doubles Combine <5.5 Finished , 12 Dec, 91 Hextar World @ Empire City Damansara, 91 Pickleball ",
@@ -1647,7 +411,7 @@
       "url": "https://www.sportssync.asia/tournament/503"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "SAY NO TO PODIUM WINNERS - SEASON 2 (PODIUM RESTRICTION) Finished , 12–13 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM25,000",
@@ -1659,7 +423,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6914936740702932154",
+      "id": "sportssync-3525727972055201466",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "SAY NO TO PODIUM WINNERS - SEASON 2 (PODIUM RESTRICTION) Finished , 12–13 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM25,000",
@@ -1671,7 +435,7 @@
       "url": "https://www.sportssync.asia/tournament/461"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "🏆 BLISS LEAGUE 🏆 LAST STOP ‼️ MEN'S DOUBLES ≤3.3 (Open Age)(1212) Finished , 12 Dec, The Pickle Hub Cheras Prize RM2,974 DUPR rated event",
@@ -1683,7 +447,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-9206225997100812574",
+      "id": "sportssync-3139673371024297113",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "🏆 BLISS LEAGUE 🏆 LAST STOP ‼️ MEN'S DOUBLES ≤3.3 (Open Age)(1212) Finished , 12 Dec, The Pickle Hub Cheras Prize RM2,974 DUPR rated event",
@@ -1695,7 +459,7 @@
       "url": "https://www.sportssync.asia/tournament/433"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PICKLE COMBINE AGE 80 & 90 LEGACY CUP Finished , 12–13 Dec, The Pickle vibe Kepong Prize RM18,600",
@@ -1707,7 +471,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4742771936017039648",
+      "id": "sportssync-3562544241158240185",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PICKLE COMBINE AGE 80 & 90 LEGACY CUP Finished , 12–13 Dec, The Pickle vibe Kepong Prize RM18,600",
@@ -1719,7 +483,7 @@
       "url": "https://www.sportssync.asia/tournament/494"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Atomic Cup 2026 - Year End Championship Finished , 18–20 Dec, Picklestop, Balakong Prize RM24,758 DUPR rated event",
@@ -1731,7 +495,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5649808319109304998",
+      "id": "sportssync-5815901144486102385",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Atomic Cup 2026 - Year End Championship Finished , 18–20 Dec, Picklestop, Balakong Prize RM24,758 DUPR rated event",
@@ -1743,7 +507,7 @@
       "url": "https://www.sportssync.asia/tournament/467"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LJA 2026 International Championships Presented by Heritage Group and ASICS Finished , 18–20 Dec, BEAT Discovery, Thailand Prize ฿415,000 DUP",
@@ -1755,7 +519,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8912413066630947230",
+      "id": "sportssync-8877616337637728923",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LJA 2026 International Championships Presented by Heritage Group and ASICS Finished , 18–20 Dec, BEAT Discovery, Thailand Prize ฿415,000 DUP",
@@ -1767,7 +531,7 @@
       "url": "https://www.sportssync.asia/tournament/491"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CooPickle Cup 2026 Finished , 19 Dec, KL Pickleball Club @ TBG Mall Prize RM3,199",
@@ -1779,7 +543,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2063550673475482123",
+      "id": "sportssync-6360664248214100698",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CooPickle Cup 2026 Finished , 19 Dec, KL Pickleball Club @ TBG Mall Prize RM3,199",
@@ -1791,7 +555,7 @@
       "url": "https://www.sportssync.asia/tournament/584"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "WELL ALIGN PICKLEBALL CHAMPIONSHIP Finished , 19 Dec, Tomaz Pickleball Club Prize RM14,510 DUPR rated event",
@@ -1803,7 +567,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8689783822493298079",
+      "id": "sportssync-1138664978604244151",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "WELL ALIGN PICKLEBALL CHAMPIONSHIP Finished , 19 Dec, Tomaz Pickleball Club Prize RM14,510 DUPR rated event",
@@ -1815,7 +579,7 @@
       "url": "https://www.sportssync.asia/tournament/530"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Secondchance Mini Tournamnet 2026 - [Women's Doubles] <2.8 (WD1912) Finished , 19 Dec, Tomaz Pickleball Club Subang Prize RM3,032",
@@ -1827,7 +591,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1552570507977075622",
+      "id": "sportssync-7846099366921809205",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Secondchance Mini Tournamnet 2026 - [Women's Doubles] <2.8 (WD1912) Finished , 19 Dec, Tomaz Pickleball Club Subang Prize RM3,032",
@@ -1839,7 +603,7 @@
       "url": "https://www.sportssync.asia/tournament/502"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "MONSTERBALL SOCIAL CLUB CHAMPIONSHIP 2026 Finished , 20 Dec, Monsterball Social Club, Selangor Prize RM17,050",
@@ -1851,7 +615,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1735905445811732342",
+      "id": "sportssync-4308772166784096931",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "MONSTERBALL SOCIAL CLUB CHAMPIONSHIP 2026 Finished , 20 Dec, Monsterball Social Club, Selangor Prize RM17,050",
@@ -1863,7 +627,7 @@
       "url": "https://www.sportssync.asia/tournament/493"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "NO CAP DUPR HAITANG OPENING PICKLEBALL TOURNAMENT 27 Dec, The Pickle vibe kinrara Prize RM18,600",
@@ -1875,7 +639,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-218864271967465149",
+      "id": "sportssync-6812130222947826945",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "NO CAP DUPR HAITANG OPENING PICKLEBALL TOURNAMENT 27 Dec, The Pickle vibe kinrara Prize RM18,600",
@@ -1887,7 +651,7 @@
       "url": "https://www.sportssync.asia/tournament/415"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "DINK! PICKLE DAILY THE LAST DINK GRAND FINALE CHAMPIONSHIP Finished , 26–27 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM34,800",
@@ -1899,7 +663,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3849997822635419391",
+      "id": "sportssync-2088234799040322129",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "DINK! PICKLE DAILY THE LAST DINK GRAND FINALE CHAMPIONSHIP Finished , 26–27 Dec, Dink! Pickle Daily, Petaling Jaya, Selangor Prize RM34,800",
@@ -1911,7 +675,7 @@
       "url": "https://www.sportssync.asia/tournament/522"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE MEN'S SINGLES CHALLENGE 2026 Finished , 27 Dec, 9Pickle Setia Alam Prize RM9,200 DUPR rated event",
@@ -1923,7 +687,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4945814276514800868",
+      "id": "sportssync-5191318406678891801",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE MEN'S SINGLES CHALLENGE 2026 Finished , 27 Dec, 9Pickle Setia Alam Prize RM9,200 DUPR rated event",
@@ -1935,7 +699,7 @@
       "url": "https://www.sportssync.asia/tournament/507"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Hawk Shark Challenger Series 2026 Finished , 27 Dec, Hawk Shark Sports Club, Johor Bahru, Johor Prize RM12,068 DUPR rated event",
@@ -1947,7 +711,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8354641965557162016",
+      "id": "sportssync-1060135749588270228",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Hawk Shark Challenger Series 2026 Finished , 27 Dec, Hawk Shark Sports Club, Johor Bahru, Johor Prize RM12,068 DUPR rated event",
@@ -1959,7 +723,7 @@
       "url": "https://www.sportssync.asia/tournament/536"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickleball Rainny Game Finished , 29–30 Dec, MYPICKLEPRO Prize RM1,220",
@@ -1971,7 +735,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2454256550048581375",
+      "id": "sportssync-465791930560143465",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickleball Rainny Game Finished , 29–30 Dec, MYPICKLEPRO Prize RM1,220",
@@ -1983,7 +747,31 @@
       "url": "https://www.sportssync.asia/tournament/580"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
+      "platform": "SportsSync",
+      "sport": "Pickleball",
+      "name": "THE FIRST SMASH 2027 CHAMPIONSHIP Ongoing , 1–3 Jan, Monsterball Social Club, Subang Jaya, Selangor Prize RM25,200",
+      "year": 2027,
+      "dates": null,
+      "venue": null,
+      "state": null,
+      "categories": [],
+      "url": "https://www.sportssync.asia"
+    },
+    {
+      "id": "sportssync-7151109421055012832",
+      "platform": "SportsSync",
+      "sport": "Pickleball",
+      "name": "THE FIRST SMASH 2027 CHAMPIONSHIP Ongoing , 1–3 Jan, Monsterball Social Club, Subang Jaya, Selangor Prize RM25,200",
+      "year": 2027,
+      "dates": null,
+      "venue": null,
+      "state": null,
+      "categories": [],
+      "url": "https://www.sportssync.asia/tournament/521"
+    },
+    {
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PICKLEBALL TOURNAMENT PCKT 1.0 Ongoing , 2 Jan, MYPICKLEPRO (HAZLAN FUTSAL), KUALA TERENGGANU Prize RM4,500 DUPR rated event",
@@ -1995,7 +783,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3920564771977428561",
+      "id": "sportssync-6856382643788924571",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PICKLEBALL TOURNAMENT PCKT 1.0 Ongoing , 2 Jan, MYPICKLEPRO (HAZLAN FUTSAL), KUALA TERENGGANU Prize RM4,500 DUPR rated event",
@@ -2007,7 +795,7 @@
       "url": "https://www.sportssync.asia/tournament/586"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Hainan Kopi Cup 1.0 Ongoing , 3 Jan, ATP Club - Pickleball Johor Bahru, Johor Prize RM15,606 DUPR rated event",
@@ -2019,7 +807,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5567664469363539247",
+      "id": "sportssync-5068845659969459193",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Hainan Kopi Cup 1.0 Ongoing , 3 Jan, ATP Club - Pickleball Johor Bahru, Johor Prize RM15,606 DUPR rated event",
@@ -2031,31 +819,7 @@
       "url": "https://www.sportssync.asia/tournament/510"
     },
     {
-      "id": "sportssync-4396277984423569972",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "THE FIRST SMASH 2027 CHAMPIONSHIP 1–3 Jan, Monsterball Social Club, Subang Jaya, Selangor Prize RM25,200",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia"
-    },
-    {
-      "id": "sportssync-5542807070579702437",
-      "platform": "SportsSync",
-      "sport": "Pickleball",
-      "name": "THE FIRST SMASH 2027 CHAMPIONSHIP 1–3 Jan, Monsterball Social Club, Subang Jaya, Selangor Prize RM25,200",
-      "year": 2027,
-      "dates": null,
-      "venue": null,
-      "state": null,
-      "categories": [],
-      "url": "https://www.sportssync.asia/tournament/521"
-    },
-    {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL WOMEN'S DOUBLES ELITE CHALLENGE 2027 COMBINE DUPR 6.299 7 Jan, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2067,7 +831,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5716443440404357275",
+      "id": "sportssync-5786546972441355422",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL WOMEN'S DOUBLES ELITE CHALLENGE 2027 COMBINE DUPR 6.299 7 Jan, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2079,7 +843,7 @@
       "url": "https://www.sportssync.asia/tournament/539"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "The Good Vibes Cup - Served by Miaow Miaow 8 Jan, PLAYA Racquet Club @ PARC Subang Prize RM16,600 DUPR rated event Livestreamed",
@@ -2091,7 +855,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3988768891803280270",
+      "id": "sportssync-4580075749425904213",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "The Good Vibes Cup - Served by Miaow Miaow 8 Jan, PLAYA Racquet Club @ PARC Subang Prize RM16,600 DUPR rated event Livestreamed",
@@ -2103,7 +867,7 @@
       "url": "https://www.sportssync.asia/tournament/583"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Oriental Clash 2027 9 Jan, PICKLE BY THE SEA, Penang Prize RM50,404",
@@ -2115,7 +879,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8403803447912308736",
+      "id": "sportssync-3801853439933775757",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Oriental Clash 2027 9 Jan, PICKLE BY THE SEA, Penang Prize RM50,404",
@@ -2127,7 +891,7 @@
       "url": "https://www.sportssync.asia/tournament/569"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "FLY CUP 2027 9–10 Jan, 55 Gatheround, Kulai Prize RM30,000 DUPR rated event",
@@ -2139,7 +903,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6394996662708697978",
+      "id": "sportssync-7714404074831764292",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "FLY CUP 2027 9–10 Jan, 55 Gatheround, Kulai Prize RM30,000 DUPR rated event",
@@ -2151,7 +915,7 @@
       "url": "https://www.sportssync.asia/tournament/561"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Ultimate Pickleball Tournament - powered by MILO® 9–10 Jan, Tomaz Pickleball, USJ, Subang Jaya Prize RM20,000 DUPR rated event Livestreamed",
@@ -2163,7 +927,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5053668584509199942",
+      "id": "sportssync-1713328827832918078",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Ultimate Pickleball Tournament - powered by MILO® 9–10 Jan, Tomaz Pickleball, USJ, Subang Jaya Prize RM20,000 DUPR rated event Livestreamed",
@@ -2175,7 +939,7 @@
       "url": "https://www.sportssync.asia/tournament/535"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "GOAT LUCK CUP 2027 (Brought to you by GKB & ZURA ) 9–10 Jan, 91 Pickleball Arena, 91 Pickleball Clubhouse Subang Prize RM72,924 DUPR rated e",
@@ -2187,7 +951,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2231782801104767402",
+      "id": "sportssync-2587919526230049871",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "GOAT LUCK CUP 2027 (Brought to you by GKB & ZURA ) 9–10 Jan, 91 Pickleball Arena, 91 Pickleball Clubhouse Subang Prize RM72,924 DUPR rated e",
@@ -2199,7 +963,7 @@
       "url": "https://www.sportssync.asia/tournament/560"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "2027 INFINITAS DOUBLES CUP COMBINED DUPR <5.699 9 Jan, Hyprground S19 PJ Prize RM3,800 DUPR rated event",
@@ -2211,7 +975,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4959136427023547755",
+      "id": "sportssync-438667140591799881",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "2027 INFINITAS DOUBLES CUP COMBINED DUPR <5.699 9 Jan, Hyprground S19 PJ Prize RM3,800 DUPR rated event",
@@ -2223,7 +987,7 @@
       "url": "https://www.sportssync.asia/tournament/549"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Grand Slam 1.0 Tournament 10 Jan, Grand Rally Pickleball, Shah Alam Prize RM16,660 DUPR rated event",
@@ -2235,7 +999,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1719495670250689555",
+      "id": "sportssync-5529371862836817204",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Grand Slam 1.0 Tournament 10 Jan, Grand Rally Pickleball, Shah Alam Prize RM16,660 DUPR rated event",
@@ -2247,7 +1011,7 @@
       "url": "https://www.sportssync.asia/tournament/524"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "DDPSC FRAMILY RALLY SERIES | MIXED DOUBLES | COMBINED DUPR ≤ 6.299 10 Jan, P3 Midah, Kuala lumpur Prize RM2,400 DUPR rated event",
@@ -2259,7 +1023,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3488460329378199126",
+      "id": "sportssync-989529683938491227",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "DDPSC FRAMILY RALLY SERIES | MIXED DOUBLES | COMBINED DUPR ≤ 6.299 10 Jan, P3 Midah, Kuala lumpur Prize RM2,400 DUPR rated event",
@@ -2271,7 +1035,7 @@
       "url": "https://www.sportssync.asia/tournament/534"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "WPC Grand Finals & Team Event 14–17 Jan, Subang Jaya",
@@ -2283,7 +1047,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1738530048955595281",
+      "id": "sportssync-3191616082024548271",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "WPC Grand Finals & Team Event 14–17 Jan, Subang Jaya",
@@ -2295,7 +1059,7 @@
       "url": "https://www.sportssync.asia/tournament/615"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL MIXED'S DOUBLES ELITE CHALLENGE 2027 COMBINE DUPR 6.299 14 Jan, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2307,7 +1071,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4107750446597687728",
+      "id": "sportssync-5253295660327162961",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL MIXED'S DOUBLES ELITE CHALLENGE 2027 COMBINE DUPR 6.299 14 Jan, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2319,7 +1083,7 @@
       "url": "https://www.sportssync.asia/tournament/540"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "ATP Ang Pow Cup 2027 🧧 15–17 Jan, ATP Club - Pickleball Johor Bahru Prize RM33,664 DUPR rated event Livestreamed",
@@ -2331,7 +1095,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6522322088269259541",
+      "id": "sportssync-6375886097532319184",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "ATP Ang Pow Cup 2027 🧧 15–17 Jan, ATP Club - Pickleball Johor Bahru Prize RM33,664 DUPR rated event Livestreamed",
@@ -2343,7 +1107,7 @@
       "url": "https://www.sportssync.asia/tournament/497"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Cosmoderm Sun.Care Pickleball Cup 2027 16 Jan, Starling Pickl3 Town Prize RM5,900",
@@ -2355,7 +1119,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3409697141647069917",
+      "id": "sportssync-1473201205245813012",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Cosmoderm Sun.Care Pickleball Cup 2027 16 Jan, Starling Pickl3 Town Prize RM5,900",
@@ -2367,7 +1131,7 @@
       "url": "https://www.sportssync.asia/tournament/512"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Circus x Red Rally 2027 (NON CHAMPIONS) 16 Jan, Picklaball Playground Shah Alam Prize RM32,964 DUPR rated event",
@@ -2379,7 +1143,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8910422105344665605",
+      "id": "sportssync-4323349963527736059",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Pickle Circus x Red Rally 2027 (NON CHAMPIONS) 16 Jan, Picklaball Playground Shah Alam Prize RM32,964 DUPR rated event",
@@ -2391,7 +1155,7 @@
       "url": "https://www.sportssync.asia/tournament/562"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE LOFT SPORTS PICKLEBALL CHAMPIONSHIP 2027 16–17 Jan, THE LOFT SPORTS, SUMMIT USJ, Subang Jaya, Selangor Prize RM16,000",
@@ -2403,7 +1167,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7520145624481713254",
+      "id": "sportssync-4787674860497153530",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "THE LOFT SPORTS PICKLEBALL CHAMPIONSHIP 2027 16–17 Jan, THE LOFT SPORTS, SUMMIT USJ, Subang Jaya, Selangor Prize RM16,000",
@@ -2415,7 +1179,7 @@
       "url": "https://www.sportssync.asia/tournament/589"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PAWS & PADDLE CHARITY PICKLEBALL CHAMPIONSHIP 2026 16–17 Jan, THE PICKLEZONE, Malaysia Prize RM8,950 DUPR rated event",
@@ -2427,7 +1191,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-9047922297527758387",
+      "id": "sportssync-2601707370714354209",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PAWS & PADDLE CHARITY PICKLEBALL CHAMPIONSHIP 2026 16–17 Jan, THE PICKLEZONE, Malaysia Prize RM8,950 DUPR rated event",
@@ -2439,7 +1203,7 @@
       "url": "https://www.sportssync.asia/tournament/542"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "2027 NEW STAR PODIUM & NON-PODIUM PAIR 16–17 Jan, The Pickle vibe Kepong Prize RM16,800",
@@ -2451,7 +1215,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2399615955360473210",
+      "id": "sportssync-7303672709909254949",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "2027 NEW STAR PODIUM & NON-PODIUM PAIR 16–17 Jan, The Pickle vibe Kepong Prize RM16,800",
@@ -2463,7 +1227,7 @@
       "url": "https://www.sportssync.asia/tournament/574"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 1 23–24 Jan, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2475,7 +1239,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8037824062174439855",
+      "id": "sportssync-3679673462332750023",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 1 23–24 Jan, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2487,7 +1251,7 @@
       "url": "https://www.sportssync.asia/tournament/590"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "KING KONG CUP 23–24 Jan, TOMAZ PICKLBALL CLUB Prize RM42,800 DUPR rated event Livestreamed",
@@ -2499,7 +1263,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8294409930791543587",
+      "id": "sportssync-4388064265422381009",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "KING KONG CUP 23–24 Jan, TOMAZ PICKLBALL CLUB Prize RM42,800 DUPR rated event Livestreamed",
@@ -2511,7 +1275,7 @@
       "url": "https://www.sportssync.asia/tournament/602"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL TEAM SHOWDOWN 2026 23 Jan, 9Pickle Setia Alam Prize RM20,000 Livestreamed",
@@ -2523,7 +1287,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8813888192704633822",
+      "id": "sportssync-2224581261308921850",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL TEAM SHOWDOWN 2026 23 Jan, 9Pickle Setia Alam Prize RM20,000 Livestreamed",
@@ -2535,7 +1299,7 @@
       "url": "https://www.sportssync.asia/tournament/496"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "The Fortune Cup 2027 24 Jan, 91 Hextar Empire City Prize RM26,500 Livestreamed",
@@ -2547,7 +1311,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3075816482998090384",
+      "id": "sportssync-8882058131550396206",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "The Fortune Cup 2027 24 Jan, 91 Hextar Empire City Prize RM26,500 Livestreamed",
@@ -2559,7 +1323,7 @@
       "url": "https://www.sportssync.asia/tournament/606"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PLAYSTATE OPEN 2.0 Pickleball Tournament (Penang) 24 Jan, Pickle By The Sea, Gurney Drive Prize RM2,000 DUPR rated event",
@@ -2571,7 +1335,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6772643542697966625",
+      "id": "sportssync-3614379555896883230",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "PLAYSTATE OPEN 2.0 Pickleball Tournament (Penang) 24 Jan, Pickle By The Sea, Gurney Drive Prize RM2,000 DUPR rated event",
@@ -2583,7 +1347,7 @@
       "url": "https://www.sportssync.asia/tournament/581"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Nextgen Pickleball League - LEG 1 29–31 Jan, Empire Pickle Club Prize RM15,900 DUPR rated event APA Community Series",
@@ -2595,7 +1359,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-8288246872612692096",
+      "id": "sportssync-8389732863255466938",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Nextgen Pickleball League - LEG 1 29–31 Jan, Empire Pickle Club Prize RM15,900 DUPR rated event APA Community Series",
@@ -2607,7 +1371,7 @@
       "url": "https://www.sportssync.asia/tournament/573"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LET'S GOAT CHAMPIONSHIP 2027 30–31 Jan, DOUBLE BOUNCE BALAKONG, Selangor Prize RM25,200",
@@ -2619,7 +1383,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4024452997672477427",
+      "id": "sportssync-3258886037660302949",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LET'S GOAT CHAMPIONSHIP 2027 30–31 Jan, DOUBLE BOUNCE BALAKONG, Selangor Prize RM25,200",
@@ -2631,7 +1395,7 @@
       "url": "https://www.sportssync.asia/tournament/613"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Amverton Pickleball Championship - 40+ / Combine 80 30 Jan, Play@bkgcr Prize RM10,750 DUPR rated event",
@@ -2643,7 +1407,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5875369307956470231",
+      "id": "sportssync-1452699600629255979",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Amverton Pickleball Championship - 40+ / Combine 80 30 Jan, Play@bkgcr Prize RM10,750 DUPR rated event",
@@ -2655,7 +1419,7 @@
       "url": "https://www.sportssync.asia/tournament/626"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "BREAKTHROUGH CUP DUPR COMBINE 5.099 & 5.299 30–31 Jan, The pickle Vibe Kepong Prize RM16,800",
@@ -2667,7 +1431,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-2298263534853125994",
+      "id": "sportssync-601276542728545069",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "BREAKTHROUGH CUP DUPR COMBINE 5.099 & 5.299 30–31 Jan, The pickle Vibe Kepong Prize RM16,800",
@@ -2679,7 +1443,7 @@
       "url": "https://www.sportssync.asia/tournament/604"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "AWANG & CO. PICKLEBALL CHAMPIONSHIP 2027 6 Feb, MYPICKLEPRO (HAZLAN FUTSAL), KUALA TERENGGANU Prize RM6,300 DUPR rated event",
@@ -2691,7 +1455,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5101389562091460593",
+      "id": "sportssync-7513736413359182948",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "AWANG & CO. PICKLEBALL CHAMPIONSHIP 2027 6 Feb, MYPICKLEPRO (HAZLAN FUTSAL), KUALA TERENGGANU Prize RM6,300 DUPR rated event",
@@ -2703,7 +1467,7 @@
       "url": "https://www.sportssync.asia/tournament/619"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL MEN'S DOUBLES ELITE CHALLENGE 2026 COMBINE DUPR 6.299 18 Feb, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2715,7 +1479,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-3930774654332722072",
+      "id": "sportssync-6443688855970571261",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "LUMIERE PICKLEBALL MEN'S DOUBLES ELITE CHALLENGE 2026 COMBINE DUPR 6.299 18 Feb, 9Pickle Setia Alam, Kuala lumpur Prize RM2,600",
@@ -2727,7 +1491,7 @@
       "url": "https://www.sportssync.asia/tournament/541"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Midnight Madness - Edisi Ramadan 19–20 Feb, SEJIWA Social Club Prize RM2,800",
@@ -2739,7 +1503,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-5467079538206952464",
+      "id": "sportssync-8358982373664295893",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Midnight Madness - Edisi Ramadan 19–20 Feb, SEJIWA Social Club Prize RM2,800",
@@ -2751,7 +1515,7 @@
       "url": "https://www.sportssync.asia/tournament/612"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CNY Horseh Cup 2.0 – 2027 Batu Pahat (Johor) 20–21 Feb, Pickle Fun Batu Pahat, Johor Prize RM38,888 DUPR rated event Livestreamed",
@@ -2763,7 +1527,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6939169906416372563",
+      "id": "sportssync-6705679882269981782",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "CNY Horseh Cup 2.0 – 2027 Batu Pahat (Johor) 20–21 Feb, Pickle Fun Batu Pahat, Johor Prize RM38,888 DUPR rated event Livestreamed",
@@ -2775,7 +1539,7 @@
       "url": "https://www.sportssync.asia/tournament/614"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Paddle Up x KCC Quarries Cup 21 Feb, NBC Sports Centre Muar Prize RM32,400 DUPR rated event Livestreamed",
@@ -2787,7 +1551,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6234004744627770660",
+      "id": "sportssync-1364274014048849586",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Paddle Up x KCC Quarries Cup 21 Feb, NBC Sports Centre Muar Prize RM32,400 DUPR rated event Livestreamed",
@@ -2799,7 +1563,7 @@
       "url": "https://www.sportssync.asia/tournament/618"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "JB CHINGAY CUP TEAM LEAGUE 1.0 2027 28 Feb, ATP Club - Pickleball Johor Bahru, Johor Prize RM3,000",
@@ -2811,7 +1575,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1715526307815239096",
+      "id": "sportssync-8102096825859342575",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "JB CHINGAY CUP TEAM LEAGUE 1.0 2027 28 Feb, ATP Club - Pickleball Johor Bahru, Johor Prize RM3,000",
@@ -2823,7 +1587,7 @@
       "url": "https://www.sportssync.asia/tournament/631"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Charity Pickleball Challenge 2027 20 Mar, Play! @ Dewani, Johor Bahru Prize RM7,500",
@@ -2835,7 +1599,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7724072372550782493",
+      "id": "sportssync-256870986033906409",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Charity Pickleball Challenge 2027 20 Mar, Play! @ Dewani, Johor Bahru Prize RM7,500",
@@ -2847,7 +1611,7 @@
       "url": "https://www.sportssync.asia/tournament/537"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 2 27–28 Mar, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2859,7 +1623,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-7301565157425715858",
+      "id": "sportssync-252824212826721583",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 2 27–28 Mar, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2871,7 +1635,7 @@
       "url": "https://www.sportssync.asia/tournament/593"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 3 22–23 May, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2883,7 +1647,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-6517995239729887404",
+      "id": "sportssync-19681542134216329",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 3 22–23 May, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed",
@@ -2895,7 +1659,7 @@
       "url": "https://www.sportssync.asia/tournament/595"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 4 10–11 Jul, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed Details coming so",
@@ -2907,7 +1671,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 5 11–12 Sept, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed Details coming s",
@@ -2919,7 +1683,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Series 6 13–14 Nov 2027, CAVE by PP Club, Ampang Prize RM6,000 DUPR rated event Livestreamed Details comi",
@@ -2931,7 +1695,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-4396277984423569972",
+      "id": "sportssync-5215945660963038592",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "Road To 16 Pickleball Championship Grand Finale 2027 11–12 Dec 2027, CAVE by PP Club, Ampang Prize RM60,000 Livestreamed Details coming soon",
@@ -2943,7 +1707,7 @@
       "url": "https://www.sportssync.asia"
     },
     {
-      "id": "sportssync-1644461279406258353",
+      "id": "sportssync-7845997363878358379",
       "platform": "SportsSync",
       "sport": "Pickleball",
       "name": "All series",
@@ -2955,7 +1719,7 @@
       "url": "https://www.sportssync.asia/tournament/series"
     },
     {
-      "id": "baseline-8651055784647590801",
+      "id": "baseline-1610187536642582589",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "GIẢI PICKLEBALL MỪNG XUÂN ĐINH MÙI - TRANH CUP HOÀI PHỐ 2027",
@@ -2967,7 +1731,7 @@
       "url": "https://baseline.my/tournaments/d65dc261-3fe6-43e6-ab64-379d52a53efa"
     },
     {
-      "id": "baseline-3510739492780504218",
+      "id": "baseline-654468943392492902",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "ACEHOLES PICKLEBALL - Dinkfest 2027 1st Annual Pickleball Tournament",
@@ -2979,7 +1743,7 @@
       "url": "https://baseline.my/tournaments/8cb64b50-5520-4184-8541-3a8cfc43df5c"
     },
     {
-      "id": "baseline-7863203764979418772",
+      "id": "baseline-2977015432599745910",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "PICKLEBALL CONNECT",
@@ -2991,7 +1755,7 @@
       "url": "https://baseline.my/tournaments/47d63c25-7f37-409f-bf97-67f77e84edf7"
     },
     {
-      "id": "baseline-3888073920933205914",
+      "id": "baseline-7174818906375251986",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "GIẢI PIKLEBALL TOURNAMENT NPG OPEN CUP 2027",
@@ -3003,7 +1767,7 @@
       "url": "https://baseline.my/tournaments/fa56949b-2f2f-47a6-a900-08a19d3efe1e"
     },
     {
-      "id": "baseline-4457692297833153662",
+      "id": "baseline-2930098905178851807",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "GIẢI PICKLE TO CONNECT",
@@ -3015,7 +1779,7 @@
       "url": "https://baseline.my/tournaments/404aa8fd-3eb2-40d3-b45d-4b3759c7dbb8"
     },
     {
-      "id": "baseline-6873307478044757103",
+      "id": "baseline-8328524941566315939",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "Upcoming Wilayah Persekutuan Kuala Lumpur",
@@ -3027,7 +1791,7 @@
       "url": "https://baseline.my/tournaments/a06506c4-7362-4b20-8e15-e8546c193a48"
     },
     {
-      "id": "baseline-6873307478044757103",
+      "id": "baseline-8328524941566315939",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "Bank Negara Malaysia Pickleball Karnival Sukan 2026",
@@ -3039,7 +1803,7 @@
       "url": "https://baseline.my/tournaments/a06506c4-7362-4b20-8e15-e8546c193a48"
     },
     {
-      "id": "baseline-7155400112142967802",
+      "id": "baseline-2278556112208844196",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "Pickle Collective Championship 2027",
@@ -3051,7 +1815,7 @@
       "url": "https://baseline.my/tournaments/bf0b63fa-b354-4144-8511-1afaabead8a0"
     },
     {
-      "id": "baseline-2876905431057074658",
+      "id": "baseline-7649155536514220243",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "Upcoming Selangor",
@@ -3063,7 +1827,7 @@
       "url": "https://baseline.my/tournaments/59a056ab-1e82-43cf-b7dd-f0e5bd969939"
     },
     {
-      "id": "baseline-2876905431057074658",
+      "id": "baseline-7649155536514220243",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "PCL Rising Stars Season 2 - Malaysia Sectional",
@@ -3075,7 +1839,7 @@
       "url": "https://baseline.my/tournaments/59a056ab-1e82-43cf-b7dd-f0e5bd969939"
     },
     {
-      "id": "baseline-801636382873175542",
+      "id": "baseline-3254404293979426105",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "PRESTIGE PICKLEBALL - BULACAN OPEN 2027",
@@ -3087,7 +1851,7 @@
       "url": "https://baseline.my/tournaments/6e12a8e6-fd12-4cdd-bd8d-dc5c8ce48b4a"
     },
     {
-      "id": "baseline-4618284155972366564",
+      "id": "baseline-7631475520108307439",
       "platform": "Baseline",
       "sport": "Pickleball / Multi-sport",
       "name": "PICKLE TECHIE CENTER - First Anniversary Tournament",
